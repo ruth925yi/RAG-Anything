@@ -1,0 +1,29 @@
+aim to accurately replicate human behavior (Park
+et al., 2023; Qian et al., 2023). Current research
+suggests that LLM-based agents become increasingly human-like in their performance and that they
+possess the remarkable ability to seamlessly adopt
+personas of different characters (Shanahan et al.,
+2023; Argyle et al., 2023). The typical paradigm
+for such simulations involves selecting an LLM,
+such as the widely used ChatGPT (Milmo, 2023),
+as a base model and crafting individual agents’
+identities through natural language prompts. For
+instance, by prepending the prompt, "John Lin is a
+pharmacy shopkeeper," to an agent’s context, the
+agent is expected to act as if his name is John and
+he works as a shopkeeper (Park et al., 2023).
+If sufficiently reliable, these simulations could
+serve as invaluable tools for exploring the intricacies of human interactions and decision-making
+processes. This would allow scientists to conduct
+their research with speed and efficiency, substantially lowering the considerable resources usually
+needed for recruiting and analyzing human subjects. Consequently, a range of studies have demonstrated the promise of these simulations across
+various disciplines, including human psychology
+(Dillion et al., 2023), social dynamics (Park et al.,
+2022), and economics (Horton, 2023; Chen et al.,
+2023).
+However, LLMs are complex statistical learners that do not depend on straightforward deductive rules. Despite exhibiting impressive emerging
+skills that challenge our current understanding of
+cognition (Wei et al., 2022; Bubeck et al., 2023),
+their indeterminate nature leaves them susceptible to unintended behaviors. One example is their
+manifestation of inherent biases, including gender
+bias (Bordia and Bowman, 2019), et
