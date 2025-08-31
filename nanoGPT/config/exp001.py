@@ -20,7 +20,7 @@ bias = False
 batch_size = 4
 gradient_accumulation_steps = 1
 learning_rate = 0.0003
-max_iters = 800
+max_iters = 400
 weight_decay = 0.1
 grad_clip = 1.0
 
