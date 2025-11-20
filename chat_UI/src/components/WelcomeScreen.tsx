@@ -123,17 +123,17 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStartChat }) => {
                   Add Your Data
                 </h3>
                 <p className="text-sm text-gray-600 text-center">
-                  Upload documents, create indexes, and expand your knowledge base.
+                  Upload documents, create topics, and expand your knowledge base.
                 </p>
               </div>
 
               <div className="flex flex-col items-center p-6 rounded-xl bg-blue-50 border border-blue-100 hover:shadow-lg transition-all duration-300">
                 <Sparkles className="w-8 h-8 mb-3" />
                 <h3 className="font-semibold text-gray-900 mb-2">
-                  Index-Aware Answers
+                  topic-Aware Answers
                 </h3>
                 <p className="text-sm text-gray-600 text-center">
-                  Choose an index and get tailored contextual answers.                </p>
+                  Choose an topic and get tailored contextual answers.                </p>
               </div>
             </div>
 

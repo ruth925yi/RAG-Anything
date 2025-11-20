@@ -39,7 +39,7 @@ export default function IndexSelect({ token, value, onChange ,reloadKey}: Props)
 
   return (
     <div className="flex items-center gap-2">
-      <span className="text-sm text-gray-600">Active index:</span>
+      <span className="text-sm text-gray-600">Active topic:</span>
       <select
         className="border rounded-lg px-2 py-1 text-sm"
         disabled={!canCall || loading}

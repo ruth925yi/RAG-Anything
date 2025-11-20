@@ -186,7 +186,7 @@ export default function IndexesDrawer({
       const resp = await removeIndex(token!, name, userId!);
       const ix = resp?.user?.indexs ?? [];
       setItems(ix);
-      setInfo(`Index "${name}" deleted.`);
+      setInfo(`Topic "${name}" deleted.`);
 
       // notify parent so the header selector refreshes immediately
       signalChanged();
@@ -203,7 +203,7 @@ export default function IndexesDrawer({
         return copy;
       });
     } catch (e: any) {
-      setErr(e?.message || "Failed to delete index");
+      setErr(e?.message || "Failed to delete topic");
     } finally {
       setDeleting((x) => (x === name ? null : x));
     }
@@ -221,22 +221,22 @@ export default function IndexesDrawer({
         }`}
       >
         <div className="p-4 border-b flex items-center justify-between">
-          <h3 className="text-lg font-bold">Index Management</h3>
+          <h3 className="text-lg font-bold">Topic Management</h3>
           <button onClick={onClose} className="text-sm hover:underline">Close</button>
         </div>
 
         <div className="p-4 space-y-6">
-          {!canCall && <div className="text-sm text-gray-600">Login required to manage indexes.</div>}
+          {!canCall && <div className="text-sm text-gray-600">Login required to manage topics.</div>}
           {err && <div className="text-sm text-red-600">{err}</div>}
           {info && <div className="text-sm text-green-700">{info}</div>}
 
           {/* New index section */}
           <section className="space-y-3">
-            <div className="font-semibold">Create new index</div>
+            <div className="font-semibold">Create new topic</div>
             <div className="flex gap-2">
               <input
                 className="flex-1 border rounded-xl px-3 py-2"
-                placeholder="New index name"
+                placeholder="New topic name"
                 value={newName}
                 onChange={(e) => setNewName(e.target.value)}
                 disabled={!canCall}
@@ -297,7 +297,7 @@ export default function IndexesDrawer({
             <table className="w-full text-left text-sm">
               <thead className="bg-gray-100">
                 <tr>
-                  <th className="px-3 py-2">Index</th>
+                  <th className="px-3 py-2">topic</th>
                   <th className="px-3 py-2 w-60">Files</th>
                   <th className="px-3 py-2 w-40">Actions</th>
                 </tr>
@@ -306,7 +306,7 @@ export default function IndexesDrawer({
                 {loading ? (
                   <tr><td className="px-3 py-3" colSpan={3}>Loading...</td></tr>
                 ) : items.length === 0 ? (
-                  <tr><td className="px-3 py-3" colSpan={3}>No indexes</td></tr>
+                  <tr><td className="px-3 py-3" colSpan={3}>No topics</td></tr>
                 ) : (
                   items.map((name) => {
                     const protectedIndex = name.toLowerCase() === PROTECTED_INDEX;
@@ -375,7 +375,7 @@ export default function IndexesDrawer({
                               onClick={() => removeIndexRow(name)}
                               disabled={protectedIndex || deleting === name}
                               className="px-2 py-1 rounded-lg border hover:bg-gray-50 disabled:opacity-60"
-                              title={protectedIndex ? "Wikipedia is protected" : "Delete index"}
+                              title={protectedIndex ? "Wikipedia is protected" : "Delete topic"}
                             >
                               {deleting === name ? "Deleting..." : "Delete"}
                             </button>
